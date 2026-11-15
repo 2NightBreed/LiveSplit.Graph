@@ -249,13 +249,13 @@ public partial class GraphSettings : UserControl, ICloneable
     private void chkGraphDeltaColor_CheckedChanged(object sender, EventArgs e)
     {
         label4.Enabled = btnGraphColor.Enabled = !chkGraphDeltaColor.Checked;
-        chkShowBestSegments.Enabled = lblBestSegmentColor.Enabled = btnBestSegmentColor.Enabled = chkGraphDeltaColor.Checked || chkGraphDeltaFillColor.Checked || chkEndPointDeltaColor.Checked;
+        UpdateBestSegmentsDesignerEnabledState();
     }
 
     private void chkGraphDeltaFillColor_CheckedChanged(object sender, EventArgs e)
     {
         label5.Enabled = btnPartialColorBehind.Enabled = label6.Enabled = btnCompleteColorBehind.Enabled = label9.Enabled = btnPartialColorAhead.Enabled = label10.Enabled = btnCompleteColorAhead.Enabled = !chkGraphDeltaFillColor.Checked;
-        chkShowBestSegments.Enabled = lblBestSegmentColor.Enabled = btnBestSegmentColor.Enabled = chkGraphDeltaColor.Checked || chkGraphDeltaFillColor.Checked || chkEndPointDeltaColor.Checked;
+        UpdateBestSegmentsDesignerEnabledState();
     }
 
     private void chkSplitIcons_CheckedChanged(object sender, EventArgs e)
@@ -264,6 +264,11 @@ public partial class GraphSettings : UserControl, ICloneable
     }
 
     private void chkEndPointDeltaColor_CheckedChanged(object sender, EventArgs e)
+    {
+        UpdateBestSegmentsDesignerEnabledState();
+    }
+
+    private void UpdateBestSegmentsDesignerEnabledState()
     {
         chkShowBestSegments.Enabled = lblBestSegmentColor.Enabled = btnBestSegmentColor.Enabled = chkGraphDeltaColor.Checked || chkGraphDeltaFillColor.Checked || chkEndPointDeltaColor.Checked;
     }
