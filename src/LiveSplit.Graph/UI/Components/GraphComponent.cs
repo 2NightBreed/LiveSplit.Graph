@@ -97,7 +97,7 @@ public class GraphComponent : IComponent
 
     private void DrawGraph(Graphics g, LiveSplitState state, float width, string comparison, TimeSpan TotalDelta, float graphEdge, float graphHeight, float middle, SolidBrush brush, Pen pen)
     {
-        pen.Width = 1.75f;
+        pen.Width = Settings.MainGraphThickness;
         pen.StartCap = System.Drawing.Drawing2D.LineCap.Round;
         pen.EndCap = System.Drawing.Drawing2D.LineCap.Round;
         var circleList = new List<PointF>();

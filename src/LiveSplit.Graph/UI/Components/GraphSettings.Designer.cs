@@ -70,11 +70,14 @@
             this.chkEndPointDeltaColor = new System.Windows.Forms.CheckBox();
             this.lblGridlinesThickness = new System.Windows.Forms.Label();
             this.nmcGridlinesThickness = new System.Windows.Forms.NumericUpDown();
+            this.lblMainGraphThickness = new System.Windows.Forms.Label();
+            this.nmcMainGraphThickness = new System.Windows.Forms.NumericUpDown();
             this.tableLayoutPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.trkHeight)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcIconSize)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcEndPointSize)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcGridlinesThickness)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nmcMainGraphThickness)).BeginInit();
             this.SuspendLayout();
             // 
             // tableLayoutPanel1
@@ -128,6 +131,8 @@
             this.tableLayoutPanel1.Controls.Add(this.chkEndPointDeltaColor, 4, 12);
             this.tableLayoutPanel1.Controls.Add(this.lblGridlinesThickness, 0, 13);
             this.tableLayoutPanel1.Controls.Add(this.nmcGridlinesThickness, 1, 13);
+            this.tableLayoutPanel1.Controls.Add(this.lblMainGraphThickness, 4, 13);
+            this.tableLayoutPanel1.Controls.Add(this.nmcMainGraphThickness, 5, 13);
             this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel1.Location = new System.Drawing.Point(7, 7);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
@@ -622,6 +627,24 @@
             this.nmcGridlinesThickness.Size = new System.Drawing.Size(52, 20);
             this.nmcGridlinesThickness.TabIndex = 43;
             // 
+            // lblMainGraphThickness
+            // 
+            this.lblMainGraphThickness.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMainGraphThickness.AutoSize = true;
+            this.lblMainGraphThickness.Location = new System.Drawing.Point(234, 385);
+            this.lblMainGraphThickness.Name = "lblMainGraphThickness";
+            this.lblMainGraphThickness.Size = new System.Drawing.Size(144, 13);
+            this.lblMainGraphThickness.TabIndex = 44;
+            this.lblMainGraphThickness.Text = "Main Graph Thickness:";
+            // 
+            // nmcMainGraphThickness
+            // 
+            this.nmcMainGraphThickness.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.nmcMainGraphThickness.Location = new System.Drawing.Point(384, 381);
+            this.nmcMainGraphThickness.Name = "nmcMainGraphThickness";
+            this.nmcMainGraphThickness.Size = new System.Drawing.Size(46, 20);
+            this.nmcMainGraphThickness.TabIndex = 45;
+            // 
             // GraphSettings
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -637,6 +660,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.nmcIconSize)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcEndPointSize)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcGridlinesThickness)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nmcMainGraphThickness)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -685,5 +709,7 @@
         private System.Windows.Forms.CheckBox chkEndPointDeltaColor;
         private System.Windows.Forms.Label lblGridlinesThickness;
         private System.Windows.Forms.NumericUpDown nmcGridlinesThickness;
+        private System.Windows.Forms.Label lblMainGraphThickness;
+        private System.Windows.Forms.NumericUpDown nmcMainGraphThickness;
     }
 }
