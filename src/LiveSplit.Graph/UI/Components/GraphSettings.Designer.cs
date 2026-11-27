@@ -68,64 +68,70 @@
             this.nmcEndPointSize = new System.Windows.Forms.NumericUpDown();
             this.chkGrayscaleIcons = new System.Windows.Forms.CheckBox();
             this.chkEndPointDeltaColor = new System.Windows.Forms.CheckBox();
+            this.lblGridlinesThickness = new System.Windows.Forms.Label();
+            this.nmcGridlinesThickness = new System.Windows.Forms.NumericUpDown();
             this.tableLayoutPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.trkHeight)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcIconSize)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcEndPointSize)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nmcGridlinesThickness)).BeginInit();
             this.SuspendLayout();
             // 
             // tableLayoutPanel1
             // 
-            this.tableLayoutPanel1.ColumnCount = 6;
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 202F));
+            this.tableLayoutPanel1.ColumnCount = 7;
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 173F));
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 29F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 29F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 150F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 52F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 29F));
-            this.tableLayoutPanel1.Controls.Add(this.btnBestSegmentColor, 5, 7);
+            this.tableLayoutPanel1.Controls.Add(this.btnBestSegmentColor, 6, 7);
             this.tableLayoutPanel1.Controls.Add(this.heightLabel, 0, 1);
-            this.tableLayoutPanel1.Controls.Add(this.btnBehindColor, 1, 2);
+            this.tableLayoutPanel1.Controls.Add(this.btnBehindColor, 2, 2);
             this.tableLayoutPanel1.Controls.Add(this.label1, 0, 2);
             this.tableLayoutPanel1.Controls.Add(this.label2, 0, 3);
             this.tableLayoutPanel1.Controls.Add(this.label3, 0, 4);
             this.tableLayoutPanel1.Controls.Add(this.label4, 0, 5);
-            this.tableLayoutPanel1.Controls.Add(this.label5, 3, 2);
-            this.tableLayoutPanel1.Controls.Add(this.label6, 3, 3);
-            this.tableLayoutPanel1.Controls.Add(this.trkHeight, 1, 1);
-            this.tableLayoutPanel1.Controls.Add(this.btnAheadColor, 1, 3);
-            this.tableLayoutPanel1.Controls.Add(this.btnGridlinesColor, 1, 4);
-            this.tableLayoutPanel1.Controls.Add(this.btnGraphColor, 1, 5);
-            this.tableLayoutPanel1.Controls.Add(this.btnPartialColorBehind, 5, 2);
-            this.tableLayoutPanel1.Controls.Add(this.btnCompleteColorBehind, 5, 3);
+            this.tableLayoutPanel1.Controls.Add(this.label5, 4, 2);
+            this.tableLayoutPanel1.Controls.Add(this.label6, 4, 3);
+            this.tableLayoutPanel1.Controls.Add(this.trkHeight, 2, 1);
+            this.tableLayoutPanel1.Controls.Add(this.btnAheadColor, 2, 3);
+            this.tableLayoutPanel1.Controls.Add(this.btnGridlinesColor, 2, 4);
+            this.tableLayoutPanel1.Controls.Add(this.btnGraphColor, 2, 5);
+            this.tableLayoutPanel1.Controls.Add(this.btnPartialColorBehind, 6, 2);
+            this.tableLayoutPanel1.Controls.Add(this.btnCompleteColorBehind, 6, 3);
             this.tableLayoutPanel1.Controls.Add(this.chkLiveGraph, 0, 8);
-            this.tableLayoutPanel1.Controls.Add(this.label8, 3, 6);
+            this.tableLayoutPanel1.Controls.Add(this.label8, 4, 6);
             this.tableLayoutPanel1.Controls.Add(this.label7, 0, 6);
-            this.tableLayoutPanel1.Controls.Add(this.btnShadowsColor, 1, 6);
-            this.tableLayoutPanel1.Controls.Add(this.btnSeparatorsColor, 5, 6);
-            this.tableLayoutPanel1.Controls.Add(this.btnPartialColorAhead, 5, 4);
-            this.tableLayoutPanel1.Controls.Add(this.btnCompleteColorAhead, 5, 5);
-            this.tableLayoutPanel1.Controls.Add(this.label9, 3, 4);
-            this.tableLayoutPanel1.Controls.Add(this.label10, 3, 5);
-            this.tableLayoutPanel1.Controls.Add(this.chkFlipGraph, 3, 8);
-            this.tableLayoutPanel1.Controls.Add(this.cmbComparison, 1, 0);
+            this.tableLayoutPanel1.Controls.Add(this.btnShadowsColor, 2, 6);
+            this.tableLayoutPanel1.Controls.Add(this.btnSeparatorsColor, 6, 6);
+            this.tableLayoutPanel1.Controls.Add(this.btnPartialColorAhead, 6, 4);
+            this.tableLayoutPanel1.Controls.Add(this.btnCompleteColorAhead, 6, 5);
+            this.tableLayoutPanel1.Controls.Add(this.label9, 4, 4);
+            this.tableLayoutPanel1.Controls.Add(this.label10, 4, 5);
+            this.tableLayoutPanel1.Controls.Add(this.chkFlipGraph, 4, 8);
+            this.tableLayoutPanel1.Controls.Add(this.cmbComparison, 2, 0);
             this.tableLayoutPanel1.Controls.Add(this.label12, 0, 0);
             this.tableLayoutPanel1.Controls.Add(this.chkShowBestSegments, 0, 7);
-            this.tableLayoutPanel1.Controls.Add(this.lblBestSegmentColor, 3, 7);
+            this.tableLayoutPanel1.Controls.Add(this.lblBestSegmentColor, 4, 7);
             this.tableLayoutPanel1.Controls.Add(this.chkGraphDeltaColor, 0, 9);
-            this.tableLayoutPanel1.Controls.Add(this.chkGraphDeltaFillColor, 3, 9);
+            this.tableLayoutPanel1.Controls.Add(this.chkGraphDeltaFillColor, 4, 9);
             this.tableLayoutPanel1.Controls.Add(this.chkSplitIcons, 0, 10);
-            this.tableLayoutPanel1.Controls.Add(this.lblIconSize, 3, 10);
-            this.tableLayoutPanel1.Controls.Add(this.nmcIconSize, 4, 10);
+            this.tableLayoutPanel1.Controls.Add(this.lblIconSize, 4, 10);
+            this.tableLayoutPanel1.Controls.Add(this.nmcIconSize, 5, 10);
             this.tableLayoutPanel1.Controls.Add(this.chkLastSubsplitIcons, 0, 11);
-            this.tableLayoutPanel1.Controls.Add(this.lblEndPointSize, 3, 11);
-            this.tableLayoutPanel1.Controls.Add(this.nmcEndPointSize, 4, 11);
+            this.tableLayoutPanel1.Controls.Add(this.lblEndPointSize, 4, 11);
+            this.tableLayoutPanel1.Controls.Add(this.nmcEndPointSize, 5, 11);
             this.tableLayoutPanel1.Controls.Add(this.chkGrayscaleIcons, 0, 12);
-            this.tableLayoutPanel1.Controls.Add(this.chkEndPointDeltaColor, 3, 12);
+            this.tableLayoutPanel1.Controls.Add(this.chkEndPointDeltaColor, 4, 12);
+            this.tableLayoutPanel1.Controls.Add(this.lblGridlinesThickness, 0, 13);
+            this.tableLayoutPanel1.Controls.Add(this.nmcGridlinesThickness, 1, 13);
             this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel1.Location = new System.Drawing.Point(7, 7);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
-            this.tableLayoutPanel1.RowCount = 13;
+            this.tableLayoutPanel1.RowCount = 14;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
@@ -139,7 +145,8 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(462, 377);
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(462, 406);
             this.tableLayoutPanel1.TabIndex = 0;
             // 
             // btnBestSegmentColor
@@ -161,7 +168,7 @@
             this.heightLabel.AutoSize = true;
             this.heightLabel.Location = new System.Drawing.Point(3, 37);
             this.heightLabel.Name = "heightLabel";
-            this.heightLabel.Size = new System.Drawing.Size(196, 13);
+            this.heightLabel.Size = new System.Drawing.Size(167, 13);
             this.heightLabel.TabIndex = 10;
             this.heightLabel.Text = "Height:";
             // 
@@ -184,7 +191,7 @@
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(3, 66);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(196, 13);
+            this.label1.Size = new System.Drawing.Size(167, 13);
             this.label1.TabIndex = 1;
             this.label1.Text = "Behind Background Color:";
             // 
@@ -194,7 +201,7 @@
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(3, 95);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(196, 13);
+            this.label2.Size = new System.Drawing.Size(167, 13);
             this.label2.TabIndex = 2;
             this.label2.Text = "Ahead Background Color:";
             // 
@@ -204,7 +211,7 @@
             this.label3.AutoSize = true;
             this.label3.Location = new System.Drawing.Point(3, 124);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(196, 13);
+            this.label3.Size = new System.Drawing.Size(167, 13);
             this.label3.TabIndex = 3;
             this.label3.Text = "Gridlines Color:";
             // 
@@ -214,7 +221,7 @@
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(3, 153);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(196, 13);
+            this.label4.Size = new System.Drawing.Size(167, 13);
             this.label4.TabIndex = 4;
             this.label4.Text = "Main Graph Color:";
             // 
@@ -327,7 +334,7 @@
             this.chkLiveGraph.Location = new System.Drawing.Point(7, 238);
             this.chkLiveGraph.Margin = new System.Windows.Forms.Padding(7, 3, 3, 3);
             this.chkLiveGraph.Name = "chkLiveGraph";
-            this.chkLiveGraph.Size = new System.Drawing.Size(192, 17);
+            this.chkLiveGraph.Size = new System.Drawing.Size(163, 17);
             this.chkLiveGraph.TabIndex = 14;
             this.chkLiveGraph.Text = "Live Graph";
             this.chkLiveGraph.UseVisualStyleBackColor = true;
@@ -349,7 +356,7 @@
             this.label7.AutoSize = true;
             this.label7.Location = new System.Drawing.Point(3, 182);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(196, 13);
+            this.label7.Size = new System.Drawing.Size(167, 13);
             this.label7.TabIndex = 7;
             this.label7.Text = "Shadows Color:";
             // 
@@ -457,7 +464,7 @@
             this.label12.AutoSize = true;
             this.label12.Location = new System.Drawing.Point(3, 8);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(196, 13);
+            this.label12.Size = new System.Drawing.Size(167, 13);
             this.label12.TabIndex = 29;
             this.label12.Text = "Comparison:";
             // 
@@ -468,7 +475,7 @@
             this.chkShowBestSegments.Location = new System.Drawing.Point(7, 209);
             this.chkShowBestSegments.Margin = new System.Windows.Forms.Padding(7, 3, 3, 3);
             this.chkShowBestSegments.Name = "chkShowBestSegments";
-            this.chkShowBestSegments.Size = new System.Drawing.Size(192, 17);
+            this.chkShowBestSegments.Size = new System.Drawing.Size(163, 17);
             this.chkShowBestSegments.TabIndex = 12;
             this.chkShowBestSegments.Text = "Show Best Segments";
             this.chkShowBestSegments.UseVisualStyleBackColor = true;
@@ -491,7 +498,7 @@
             this.chkGraphDeltaColor.Location = new System.Drawing.Point(7, 267);
             this.chkGraphDeltaColor.Margin = new System.Windows.Forms.Padding(7, 3, 3, 3);
             this.chkGraphDeltaColor.Name = "chkGraphDeltaColor";
-            this.chkGraphDeltaColor.Size = new System.Drawing.Size(192, 17);
+            this.chkGraphDeltaColor.Size = new System.Drawing.Size(163, 17);
             this.chkGraphDeltaColor.TabIndex = 32;
             this.chkGraphDeltaColor.Text = "Graph Delta Color";
             this.chkGraphDeltaColor.UseVisualStyleBackColor = true;
@@ -517,7 +524,7 @@
             this.chkSplitIcons.Location = new System.Drawing.Point(7, 296);
             this.chkSplitIcons.Margin = new System.Windows.Forms.Padding(7, 3, 3, 3);
             this.chkSplitIcons.Name = "chkSplitIcons";
-            this.chkSplitIcons.Size = new System.Drawing.Size(192, 17);
+            this.chkSplitIcons.Size = new System.Drawing.Size(163, 17);
             this.chkSplitIcons.TabIndex = 34;
             this.chkSplitIcons.Text = "Split Icons";
             this.chkSplitIcons.UseVisualStyleBackColor = true;
@@ -548,7 +555,7 @@
             this.chkLastSubsplitIcons.Location = new System.Drawing.Point(7, 325);
             this.chkLastSubsplitIcons.Margin = new System.Windows.Forms.Padding(7, 3, 3, 3);
             this.chkLastSubsplitIcons.Name = "chkLastSubsplitIcons";
-            this.chkLastSubsplitIcons.Size = new System.Drawing.Size(192, 17);
+            this.chkLastSubsplitIcons.Size = new System.Drawing.Size(163, 17);
             this.chkLastSubsplitIcons.TabIndex = 37;
             this.chkLastSubsplitIcons.Text = "Last Subsplit Icons";
             this.chkLastSubsplitIcons.UseVisualStyleBackColor = true;
@@ -578,7 +585,7 @@
             this.chkGrayscaleIcons.Location = new System.Drawing.Point(7, 354);
             this.chkGrayscaleIcons.Margin = new System.Windows.Forms.Padding(7, 3, 3, 3);
             this.chkGrayscaleIcons.Name = "chkGrayscaleIcons";
-            this.chkGrayscaleIcons.Size = new System.Drawing.Size(192, 17);
+            this.chkGrayscaleIcons.Size = new System.Drawing.Size(163, 17);
             this.chkGrayscaleIcons.TabIndex = 40;
             this.chkGrayscaleIcons.Text = "Grayscale Icons";
             this.chkGrayscaleIcons.UseVisualStyleBackColor = true;
@@ -596,6 +603,25 @@
             this.chkEndPointDeltaColor.UseVisualStyleBackColor = true;
             this.chkEndPointDeltaColor.CheckedChanged += new System.EventHandler(this.chkEndPointDeltaColor_CheckedChanged);
             // 
+            // lblGridlinesThickness
+            // 
+            this.lblGridlinesThickness.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblGridlinesThickness.AutoSize = true;
+            this.lblGridlinesThickness.Location = new System.Drawing.Point(3, 385);
+            this.lblGridlinesThickness.Name = "lblGridlinesThickness";
+            this.lblGridlinesThickness.Size = new System.Drawing.Size(167, 13);
+            this.lblGridlinesThickness.TabIndex = 42;
+            this.lblGridlinesThickness.Text = "Gridlines Thickness:";
+            // 
+            // nmcGridlinesThickness
+            // 
+            this.nmcGridlinesThickness.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.tableLayoutPanel1.SetColumnSpan(this.nmcGridlinesThickness, 2);
+            this.nmcGridlinesThickness.Location = new System.Drawing.Point(176, 381);
+            this.nmcGridlinesThickness.Name = "nmcGridlinesThickness";
+            this.nmcGridlinesThickness.Size = new System.Drawing.Size(52, 20);
+            this.nmcGridlinesThickness.TabIndex = 43;
+            // 
             // GraphSettings
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -603,13 +629,14 @@
             this.Controls.Add(this.tableLayoutPanel1);
             this.Name = "GraphSettings";
             this.Padding = new System.Windows.Forms.Padding(7);
-            this.Size = new System.Drawing.Size(476, 391);
+            this.Size = new System.Drawing.Size(476, 420);
             this.Load += new System.EventHandler(this.GraphSettings_Load);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.tableLayoutPanel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.trkHeight)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcIconSize)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nmcEndPointSize)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nmcGridlinesThickness)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -656,5 +683,7 @@
         private System.Windows.Forms.NumericUpDown nmcEndPointSize;
         private System.Windows.Forms.CheckBox chkGrayscaleIcons;
         private System.Windows.Forms.CheckBox chkEndPointDeltaColor;
+        private System.Windows.Forms.Label lblGridlinesThickness;
+        private System.Windows.Forms.NumericUpDown nmcGridlinesThickness;
     }
 }

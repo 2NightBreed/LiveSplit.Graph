@@ -82,7 +82,7 @@ public class GraphComponent : IComponent
 
         CalculateGridlines(state, width, totalDelta, graphEdge, graphHeight, out double gridValueX, out double gridValueY);
 
-        var pen = new Pen(Settings.GridlinesColor, 2.0f);
+        var pen = new Pen(Settings.GridlinesColor, Settings.GridlinesThickness);
         DrawGridlines(g, width, graphHeight, middle, gridValueX, gridValueY, pen);
 
         try
