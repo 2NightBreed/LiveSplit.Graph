@@ -50,6 +50,7 @@ public partial class GraphSettings : UserControl, ICloneable
     {
         InitializeComponent();
         GraphHeight = 120;
+        trkHeight.ValueChanged += trkHeight_ValueChanged;
         GraphWidth = 180;
         IconSize = 16;
         EndPointSize = 5;
@@ -279,5 +280,10 @@ public partial class GraphSettings : UserControl, ICloneable
     private void UpdateBestSegmentsDesignerEnabledState()
     {
         chkShowBestSegments.Enabled = lblBestSegmentColor.Enabled = btnBestSegmentColor.Enabled = chkGraphDeltaColor.Checked || chkGraphDeltaFillColor.Checked || chkEndPointDeltaColor.Checked;
+    }
+
+    private void trkHeight_ValueChanged(object sender, EventArgs e)
+    {
+        heightLabel.Text = $"{"Height:"} {trkHeight.Value}";
     }
 }

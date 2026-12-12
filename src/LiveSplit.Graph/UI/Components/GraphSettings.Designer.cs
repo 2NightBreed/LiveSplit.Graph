@@ -266,6 +266,7 @@
             this.trkHeight.TabIndex = 1;
             this.trkHeight.TickStyle = System.Windows.Forms.TickStyle.None;
             this.trkHeight.Value = 20;
+            this.trkHeight.ValueChanged += new System.EventHandler(this.trkHeight_ValueChanged);
             // 
             // btnAheadColor
             // 
